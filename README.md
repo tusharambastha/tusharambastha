@@ -81,13 +81,15 @@ Computer Science student interested in software development, backend engineering
 
 ---
 
+
 ## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharambastha&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=A78BFA&area=true&hide_border=true" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tusharambastha&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=A78BFA&area=true&hide_border=true" />
 
 </div>
+
 
 ---
 
