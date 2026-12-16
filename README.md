@@ -22,35 +22,98 @@ Computer Science student interested in software development, backend engineering
 - Exploring AI, LLMs and modern technologies.
 - Interested in collaborative projects and open-source development.
 
-## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Languages | Java, JavaScript, Python |
-| Backend | Spring Boot, Flask, REST APIs |
-| Frontend | HTML, CSS, React |
-| Database | MySQL, MongoDB |
-| Tools | Git, GitHub, VS Code, IntelliJ IDEA |
-| Core Concepts | OOP, DSA, Collections, JDBC |
+<div align="center">
+
+## 🛠️ Technical Skills
+
+*Technologies and tools I work with*
+
+<table align="center">
+  <tr>
+    <th align="center">Category</th>
+    <th align="center">Technologies</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td align="center">Java · JavaScript · Python</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td align="center">Spring Boot · Flask · REST APIs</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td align="center">HTML · CSS · React</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Database</b></td>
+    <td align="center">MySQL · MongoDB</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td align="center">Git · GitHub · VS Code · IntelliJ IDEA</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Core Concepts</b></td>
+    <td align="center">OOP · DSA · Collections · JDBC</td>
+  </tr>
+</table>
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-| Project | Repository |
-|---|---|
-| SurakshaAR | [View Project](https://github.com/tusharambastha/SurakshaAR) |
-| ManakSetu | [View Project](https://github.com/tusharambastha/ManakSetu) |
-| CareerIQ AI | [View Project](https://github.com/tusharambastha/careeriq-ai) |
-| Portfolio | [View Project](https://github.com/tusharambastha/portfolio) |
-| Profile README | [View Project](https://github.com/tusharambastha/tusharambastha) |
-| CareerIQ | [View Project](https://github.com/tusharambastha/CareerIQ) |
-| College Coding Platform | [View Project](https://github.com/U-jwal/Collage-Coding-Plateform-Frontend) |
-| OIST ACM AOC Paradox Smashers | [View Project](https://github.com/tusharambastha/OIST-ACM-AOC-ParadoxSmashers) |
-| CryptoVault | [View Project](https://github.com/tusharambastha/CryptoVault) |
-| EduFund | [View Project](https://github.com/tusharambastha/EduFund) |
+*Some of my projects and development work*
 
----
+<table align="center">
+  <tr>
+    <th align="center">Project</th>
+    <th align="center">Repository</th>
+  </tr>
+  <tr>
+    <td align="center"><b>SurakshaAR</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/SurakshaAR">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>ManakSetu</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/ManakSetu">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>CareerIQ AI</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/careeriq-ai">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Portfolio</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/portfolio">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Profile README</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/tusharambastha">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>CareerIQ</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/CareerIQ">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>College Coding Platform</b></td>
+    <td align="center"><a href="https://github.com/U-jwal/Collage-Coding-Plateform-Frontend">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>OIST ACM AOC Paradox Smashers</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/OIST-ACM-AOC-ParadoxSmashers">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>CryptoVault</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/CryptoVault">↗ View Project</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>EduFund</b></td>
+    <td align="center"><a href="https://github.com/tusharambastha/EduFund">↗ View Project</a></td>
+  </tr>
+</table>
+
+</div>
 
 ## Currently Learning
 
@@ -61,15 +124,17 @@ Computer Science student interested in software development, backend engineering
 
 ---
 
+
 ## GitHub Analytics
 
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=tusharambastha&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharambastha&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharambastha&layout=compact&hide=C%2B%2B&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
 
 </div>
+
 
 ## GitHub Streak
 
