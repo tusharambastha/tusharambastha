@@ -125,15 +125,17 @@ Computer Science student interested in software development, backend engineering
 ---
 
 
+
 ## GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=tusharambastha&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharambastha&layout=compact&hide=C%2B%2B&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharambastha&layout=compact&hide=cpp%2CC%2B%2B&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
 
 </div>
+
+
 
 
 ## GitHub Streak
